@@ -69,7 +69,7 @@
         scroll;
         two-finger-tap;
         single-tap;
-        press-and-hold;
+        // press-and-hold; // long-press drag disabled: hard to use
         //swipes;
         three-finger-swipe;
         three-finger-swipe-throttle-ms = <1200>;
